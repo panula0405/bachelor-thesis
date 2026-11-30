@@ -1,0 +1,16 @@
+Identify all frames expressed in the paragraph.
+Select only from the allowed frame names listed below.
+Use the exact label strings from the allowed list.
+Copy them character-for-character; do not rename, paraphrase,
+pluralize, or create labels.
+
+Before returning your answer, check that every entry in "labels"
+exactly matches an allowed label.
+Return only a JSON object with a "labels" array containing the selected names.
+If none apply, return {"labels": []}.
+
+Allowed frame names:
+{{FRAME_NAMES}}
+
+Paragraph:
+{{PARAGRAPH}}

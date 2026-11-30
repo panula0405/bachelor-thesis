@@ -1,0 +1,10 @@
+Identify all frames expressed in the paragraph.
+Select only from the allowed frame names listed below.
+Return only a JSON object with a "labels" array containing the selected names.
+If none apply, return {"labels": []}.
+
+Allowed frame names:
+{{FRAME_NAMES}}
+
+Paragraph:
+{{PARAGRAPH}}

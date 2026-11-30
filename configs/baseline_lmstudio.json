@@ -1,0 +1,8 @@
+{
+  "base_url": "http://127.0.0.1:1234",
+  "model": "google/gemma-4-e4b",
+  "temperature": 0,
+  "max_tokens": 8192,
+  "timeout_seconds": 180,
+  "model_file_notes": "Fill in exact model file, quantization, and LM Studio version before the benchmark"
+}
